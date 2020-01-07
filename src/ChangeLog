@@ -1,3 +1,12 @@
+2019-11-23  Raimund Jacob  <raimund.jacob@pinuts.de>
+
+	[lib] Fix CVE-2019-16200.
+
+	Reported by Austin James Gadient <agadient@mit.edu>, w/ patch.  Thanks!
+
+	* http-server/http-core.h (struct http_socket):
+	Change type of member ‘contentlength’ to ‘size_t’.
+
 2015-03-15  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[guile] Fix bug: Use ‘eqv?’ for goodstuff hashing.
