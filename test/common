@@ -108,7 +108,10 @@
       (let loop ((patience patience))
         (catch 'system-error
                (lambda ()
-                 (connect sock AF_INET (inet-aton v4-addr) port)
+                 (connect sock AF_INET (cond-expand
+                                        (guile-2 (inet-pton AF_INET v4-addr))
+                                        (else (inet-aton v4-addr)))
+                          port)
                  (and VERBOSE? (fso "(connected) ~A\n" sock))
                  sock)
                (lambda (key . args)

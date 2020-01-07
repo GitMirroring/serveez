@@ -1,3 +1,9 @@
+2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[slog] Use ‘inet-pton’ for Guile 2.
+
+	* common (parental-duties try-connect): ...here, in ‘connect’ call.
+
 2013-12-04  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[v] Add support to specify shell for "make check" child procs.
