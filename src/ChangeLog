@@ -1,5 +1,12 @@
 2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[lib] Follow ‘contentlength’ type change w/ format change.
+
+	* http-server/http-proto.c (http_info_client):
+	Change format string from ‘%d’ to ‘%zu’, for contentlength output.
+
+2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[lib] Follow ‘contentlength’ type change w/ other vars.
 
 	Continuation of 2019-11-23, "Fix CVE-2019-16200".
