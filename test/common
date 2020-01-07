@@ -26,6 +26,12 @@
 ;;;---------------------------------------------------------------------------
 ;;; procedures
 
+(cond-expand
+ (guile-2
+  (use-modules
+   (rnrs io ports)))
+ (else #f))
+
 (define (hex n)
   (number->string n 16))
 
@@ -66,6 +72,16 @@
   (lambda ()
     (kill pid SIGINT)))
 
+(define read-c
+  (cond-expand
+   (guile-2 (lambda (sock)
+              (let ((got (get-u8 sock)))
+                (if (eof-object? got)
+                    got
+                    (integer->char got)))))
+   (else
+    read-char)))
+
 (define (read-until-proc end dispose as)
   (let ((end? (cond ((procedure? end) end)
                     ((number? end) (let ((n end))
@@ -76,7 +92,7 @@
                     (else eof-object?))))
     (lambda (sock)
       (let loop ((acc '()))
-        (let ((c (read-char sock)))
+        (let ((c (read-c sock)))
           (if (end? c)
               (apply dispose (reverse! acc))
               (loop (cons (as c) acc))))))))
