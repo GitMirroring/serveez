@@ -256,7 +256,7 @@ http_cgi_read (svz_socket_t *sock)
 int
 http_cgi_write (svz_socket_t *sock)
 {
-  int do_write;
+  size_t do_write;
   int num_written;
   http_socket_t *http = sock->data;
 

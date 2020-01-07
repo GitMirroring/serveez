@@ -1,5 +1,14 @@
 2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[lib] Follow ‘contentlength’ type change w/ other vars.
+
+	Continuation of 2019-11-23, "Fix CVE-2019-16200".
+
+	* http-server/http-cgi.c (http_cgi_write):
+	Change type of ‘do_write’ to ‘size_t’, as well.
+
+2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[C int] Init some optionhash_extract_FOO target vars.
 
 	These were caught by GCC 6.3 ‘-Wmaybe-uninitialized’.
