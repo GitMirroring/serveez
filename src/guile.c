@@ -1163,7 +1163,7 @@ Emit error messages (to stderr).  */)
   /* Is that TCP?  */
   if (!strcmp (proto, PORTCFG_TCP))
     {
-      int port;
+      int port = 0;
       cfg->proto = SVZ_PROTO_TCP;
       err |= optionhash_extract_int (options, PORTCFG_PORT, 0, 0,
                                      &port, action);
@@ -1180,7 +1180,7 @@ Emit error messages (to stderr).  */)
   /* Maybe UDP?  */
   else if (!strcmp (proto, PORTCFG_UDP))
     {
-      int port;
+      int port = 0;
       cfg->proto = SVZ_PROTO_UDP;
       err |= optionhash_extract_int (options, PORTCFG_PORT,
                                      0, 0, &port, action);

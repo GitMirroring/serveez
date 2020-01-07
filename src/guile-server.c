@@ -1455,7 +1455,7 @@ Return @code{#t} on success.  */)
   enum guile_functions_ix n;
   int err = 0;
   svz_hash_t *options;
-  SCM proc, functions;
+  SCM proc = SCM_BOOL_F, functions;
   svz_servertype_t *stype;
   char action[ACTIONBUFSIZE];
 
