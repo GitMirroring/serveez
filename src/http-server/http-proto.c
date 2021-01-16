@@ -1,7 +1,7 @@
 /*
  * http-proto.c - http protocol implementation
  *
- * Copyright (C) 2011-2014 Thien-Thi Nguyen
+ * Copyright (C) 2011-2014, 2020, 2021 Thien-Thi Nguyen
  * Copyright (C) 2000, 2001, 2002, 2003, 2004 Stefan Jahn <stefan@lkcc.org>
  *
  * This is free software; you can redistribute it and/or modify
@@ -959,7 +959,7 @@ http_info_client (UNUSED svz_server_t *server, svz_socket_t *sock)
       sprintf (text,
                "  * receiving cgi input\r\n"
                "    pid            : %d\r\n"
-               "    content-length : %d bytes left\r\n",
+               "    content-length : %zu bytes left\r\n",
                (int) http->pid, http->contentlength);
       strcat (info, text);
     }

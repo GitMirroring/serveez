@@ -1,7 +1,7 @@
 /*
  * guile-server.c - guile server modules
  *
- * Copyright (C) 2011-2014 Thien-Thi Nguyen
+ * Copyright (C) 2011-2014, 2020, 2021 Thien-Thi Nguyen
  * Copyright (C) 2001, 2002, 2003, 2004 Stefan Jahn <stefan@lkcc.org>
  *
  * This is free software; you can redistribute it and/or modify it
@@ -1455,7 +1455,7 @@ Return @code{#t} on success.  */)
   enum guile_functions_ix n;
   int err = 0;
   svz_hash_t *options;
-  SCM proc, functions;
+  SCM proc = SCM_BOOL_F, functions;
   svz_servertype_t *stype;
   char action[ACTIONBUFSIZE];
 

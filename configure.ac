@@ -1,6 +1,6 @@
 dnl configure.ac --- food for -*-autoconf-*- et al
 dnl
-dnl Copyright (C) 2011-2014 Thien-Thi Nguyen
+dnl Copyright (C) 2011-2014, 2020, 2021 Thien-Thi Nguyen
 dnl Copyright (C) 2000, 2001, 2002, 2003, 2004 Stefan Jahn <stefan@lkcc.org>
 dnl Copyright (C) 2000, 2001 Raimund Jacob <raimi@lkcc.org>
 dnl Copyright (C) 1999 Martin Grabmueller <mgrabmue@cs.tu-berlin.de>
@@ -31,6 +31,10 @@ AC_CANONICAL_BUILD
 AC_CANONICAL_HOST
 AC_CANONICAL_TARGET
 AM_INIT_AUTOMAKE([1.12.2 no-define no-dist-gzip dist-lzip dist-xz serial-tests])
+
+# Make sure configuration doesn't auto-compile anything.
+GUILE_AUTO_COMPILE=0
+export GUILE_AUTO_COMPILE
 
 SNUGGLE_MAINT_MODE
 

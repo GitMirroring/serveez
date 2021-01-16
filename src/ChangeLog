@@ -1,3 +1,37 @@
+2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[lib] Follow ‘contentlength’ type change w/ format change.
+
+	* http-server/http-proto.c (http_info_client):
+	Change format string from ‘%d’ to ‘%zu’, for contentlength output.
+
+2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[lib] Follow ‘contentlength’ type change w/ other vars.
+
+	Continuation of 2019-11-23, "Fix CVE-2019-16200".
+
+	* http-server/http-cgi.c (http_cgi_write):
+	Change type of ‘do_write’ to ‘size_t’, as well.
+
+2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[C int] Init some optionhash_extract_FOO target vars.
+
+	These were caught by GCC 6.3 ‘-Wmaybe-uninitialized’.
+
+	* guile-server.c (guile_define_servertype): Init ‘proc’.
+	* guile.c (guile_define_port): Init ‘port’ -- 2 instances.
+
+2019-11-23  Raimund Jacob  <raimund.jacob@pinuts.de>
+
+	[lib] Fix CVE-2019-16200.
+
+	Reported by Austin James Gadient <agadient@mit.edu>, w/ patch.  Thanks!
+
+	* http-server/http-core.h (struct http_socket):
+	Change type of member ‘contentlength’ to ‘size_t’.
+
 2015-03-15  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[guile] Fix bug: Use ‘eqv?’ for goodstuff hashing.
@@ -6684,7 +6718,7 @@
 	* serveez.c: File created.
 
 
-Copyright (C) 2011-2014 Thien-Thi Nguyen
+Copyright (C) 2011-2014, 2020, 2021 Thien-Thi Nguyen
 Copyright (C) 2000, 2001, 2002, 2006, 2007 Stefan Jahn
 Copyright (C) 1999, 2000, 2001 Raimund Jacob
 Copyright (C) 1999 Martin Grabmueller
