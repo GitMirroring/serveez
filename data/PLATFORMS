@@ -61,3 +61,4 @@ i686-pc-linux-gnu		gcc	0.2.0	  ok
 i686-pc-linux-gnu		gcc	0.2.1	  ok
 i686-pc-linux-gnu		gcc	0.2.2	  ok
 x86_64-suse-linux		clang	0.2.2	  ok, clang 3.3, thread-model: posix, openSUSE 13.1
+x86_64-pc-linux-gnu		gcc	0.2.2	  ok
