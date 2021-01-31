@@ -23,7 +23,7 @@
 	* guile-server.c (guile_define_servertype): Init ‘proc’.
 	* guile.c (guile_define_port): Init ‘port’ -- 2 instances.
 
-2019-11-23  Raimund Jacob  <raimund.jacob@pinuts.de>
+2019-11-23  Raimund Jacob-Bloedorn  <raimi@lkcc.org>
 
 	[lib] Fix CVE-2019-16200.
 
