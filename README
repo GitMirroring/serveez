@@ -17,9 +17,14 @@ This current version is known to work with Guile 1.4 and later.
 It also needs a reasonably conformant C99 compiler.  For more information,
 please refer to the section "Building and installing" in the manual.
 
+Requirements are different for maintainer mode (building from git
+repository) and building from source distribution. Maintainer mode
+needs more, but if you do that, just read the error messages and
+install what's missing.
 
-Installation
-============
+
+Building/Installation from source distribtion
+=============================================
 
 See INSTALL for general instructions on configuring and building Serveez.
 See the manual (doc/serveez.info) chapter "Using Serveez", for details on
@@ -49,23 +54,23 @@ Before installing, consider doing "make check" and reporting any errors
 or strangeness you might encounter to bug-serveez (at gnu dot org).
 
 
-Getting the latest source
+Build from git repository
 =========================
 
 You can always get the latest Serveez source from our public repository.
 Please use an official release if you want to work with Serveez.  The
 source from the repository might not even compile.
 
-    $ git clone git://git.sv.gnu.org/serveez.git
+    $ git clone ssh://git.savannah.gnu.org:/srv/git/serveez.git
 
 Run `sh autogen.sh' (see comments for prerequisite tools) to bootstrap.
-Also, you might need to configure with `--enable-maintainer-mode'.
+Then run `./configure --enable-maintainer-mode'.
 
 
 
 Copyright (C) 2011-2014, 2020, 2021 Thien-Thi Nguyen
 Copyright (C) 2000, 2001, 2002, 2003 Stefan Jahn <stefan@lkcc.org>
-Copyright (C) 2000 Raimund Jacob <raimi@lkcc.org>
+Copyright (C) 2000,2021 Raimund Jacob-Bloedorn <raimi@lkcc.org>
 Copyright (C) 1999 Martin Grabmueller <mgrabmue@cs.tu-berlin.de>
 
 Copying and distribution of this file, with or without modification,
