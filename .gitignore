@@ -27,6 +27,7 @@ Makefile.in
 /configure
 /libtool
 /stamp-h*
+/serveez-*.tar.*
 
 /guile-baux
 /build-aux/ar-lib
