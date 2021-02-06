@@ -64,7 +64,7 @@ source from the repository might not even compile.
     $ git clone ssh://git.savannah.gnu.org:/srv/git/serveez.git
 
 Run `sh autogen.sh' (see comments for prerequisite tools) to bootstrap.
-Then run `./configure --enable-maintainer-mode'.
+Then run `./configure --enable-maint-mode'.
 
 
 
