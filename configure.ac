@@ -22,7 +22,7 @@ dnl
 dnl ----------------------------------------------------------------------
 dnl init
 
-AC_PREREQ([2.64])
+AC_PREREQ([2.71])
 AC_INIT([GNU Serveez],[0.2.2],[bug-serveez@gnu.org])
 AC_CONFIG_HEADERS([src/config.h src/svzconfig.h src/guile-missing.h])
 AC_CONFIG_AUX_DIR([build-aux])
@@ -261,10 +261,10 @@ AC_CHECK_PROG([WINDRES],[windres],[windres],[:])
 
 dnl
 dnl Check for a proper C compiler.
+dnl This will error out if not found:
+dnl (info "(autoconf) C Compiler")
 dnl
-AC_PROG_CC_C99
-AS_IF([test xno = x"$ac_cv_prog_cc_c99"],
-[AC_MSG_ERROR([No C99 capable compiler found -- see README.])])
+AC_PROG_CC
 
 dnl
 dnl Figure out how to invoke the C preprocessor.  This is mainly

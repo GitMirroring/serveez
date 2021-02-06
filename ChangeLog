@@ -1,3 +1,11 @@
+2021-02-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build] Use AC_PROG_CC directly.
+
+	* configure.ac (AC_PREREQ): Bump to "2.71".
+	(AC_PROG_CC_C99): Delete; replace w/ ‘AC_PROG_CC’; no
+	longer check and error out -- AC_PROG_CC does that for us.
+
 2020-11-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Suppress Guile "auto-compilation".
