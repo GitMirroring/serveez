@@ -1,3 +1,10 @@
+2021-02-28  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build int] Add abstraction: gbxtool
+
+	* autogen.sh (gbxtool): New var; use it throughout,
+	instead of ‘./guile-baux/guile-baux-tool’.
+
 2021-02-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Use AC_PROG_CC directly.

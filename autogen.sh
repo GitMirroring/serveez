@@ -27,15 +27,17 @@ if [ ! -e guile-baux ]; then
     (cd guile-baux && make)
 fi
 
+gbxtool=./guile-baux/guile-baux-tool
+
 # Short overview of the versions
-for tool in autoconf libtool automake makeinfo ./guile-baux/guile-baux-tool make ; do
+for tool in autoconf libtool automake makeinfo $gbxtool make ; do
     $tool --version | sed 's/^/using: /;1q'
 done
 
 # Make some Guile-BAUX functionality available.
-./guile-baux/guile-baux-tool snuggle h src/gi-sup/
-./guile-baux/guile-baux-tool snuggle m4 m4/
-./guile-baux/guile-baux-tool import \
+$gbxtool snuggle h src/gi-sup/
+$gbxtool snuggle m4 m4/
+$gbxtool import \
     c2x \
     as-C-byte-array \
     punify \
