@@ -178,8 +178,12 @@ guile_get_current_load_port (void)
 
 #if GI_LEVEL (2, 2)                     /* TODO: Use GI_LEVEL_2_2 */
 #define PORT_FILENAME(x)  scm_port_filename (x)
+#define PORT_LINUM(x)     gi_scm2int (scm_port_line (x))
+#define PORT_COL(x)       gi_scm2int (scm_port_column (x))
 #else
 #define PORT_FILENAME(x)  SCM_FILENAME (x)
+#define PORT_LINUM(x)     SCM_LINUM (x)
+#define PORT_COL(x)       SCM_COL (x)
 #endif
 
 /*
@@ -206,8 +210,8 @@ guile_error (char *format, ...)
            (lp_valid_p && GI_GET_XREP_MAYBE (file, filename)
             ? file
             : "undefined"),
-           lp_valid_p ? (long) SCM_LINUM (lp) + 1 : 0,
-           lp_valid_p ? (long) SCM_COL (lp) : 0);
+           lp_valid_p ? (long) PORT_LINUM (lp) + 1 : 0,
+           lp_valid_p ? (long) PORT_COL (lp) : 0);
 
   va_start (args, format);
   vfprintf (stderr, format, args);
