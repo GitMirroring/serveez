@@ -315,16 +315,19 @@ See the end for copying conditions.
         (qux): Update call to ‘bar’.
         * doc.texi (ref): Mention "header.h".
 
-***** entries titled with suffix "; nfc."
+***** entries titled with suffix "; nfc"
       Some changes don't merit an entry in ChangeLog; for those, simply
-      append "; nfc." (non-fruitful change) to the TITLE to mark that
+      append "; nfc" (non-fruitful change) to the TITLE to mark that
       its omission from the ChangeLog is intentional.  You can omit
       other sections if you wish.  For example, here is a one line
       (TITLE only) entry:
 
-      [maint] Add top-level file HACKING; nfc.
+      [maint] Add top-level file HACKING; nfc
 
 ***** conventions for TITLE
+******* no need to end with punctuation
+	Ending punctuation (period, typically) is purely optional.
+	
 ******* tag
 	To help identify the area of the change, include one or more
 	tags in square braces at the beginning of the TITLE.  For
@@ -333,7 +336,7 @@ See the end for copying conditions.
 	should be short and (if more than one) separated by a space.
 	For example:
 
-	[guile int] Avoid deprecated libguile elements.
+	[guile int] Avoid deprecated libguile elements
 
 ******* globbing ok
 	Unlike in the rest of the ChangeLog entry, you can use wildcards
@@ -346,11 +349,11 @@ See the end for copying conditions.
 	by "GROUP: ELEMENT,...".  Each ELEMENT should be left unquoted.
 	Some examples, in normal/stylized pairs:
 
-	[api] Add func ‘foo_bar_baz’.
+	[api] Add func ‘foo_bar_baz’
 	[api] New func: foo_bar_baz
-	[int] Add bus commands ‘WAIT’, ‘PROBE’.
+	[int] Add bus commands ‘WAIT’, ‘PROBE’
 	[int] New bus commands: WAIT, PROBE
-	[guile] Remove bindings ‘gh_car’, ‘gh_cdr’, ‘gh_list’.
+	[guile] Remove bindings ‘gh_car’, ‘gh_cdr’, ‘gh_list’
 	[guile] Removed 3 bindings: gh_*
 
 	Note that the stylized example in the last pair uses globbing.
