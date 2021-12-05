@@ -176,6 +176,12 @@ guile_get_current_load_port (void)
   return SCM_UNDEFINED;
 }
 
+#if GI_LEVEL (2, 2)                     /* TODO: Use GI_LEVEL_2_2 */
+#define PORT_FILENAME(x)  scm_port_filename (x)
+#else
+#define PORT_FILENAME(x)  SCM_FILENAME (x)
+#endif
+
 /*
  * Report some error at the current scheme position.  Prints to stderr
  * but lets the program continue.  The format string @var{format} does not
@@ -192,7 +198,7 @@ guile_error (char *format, ...)
        Guile 1.8 but not 2.0 (which is succeptible to segv).
        TODO: Do all validation in ‘guile_get_current_load_port’.  */
     && SCM_OPINPORTP (lp);
-  SCM filename = lp_valid_p ? SCM_FILENAME (lp) : SCM_BOOL_F;
+  SCM filename = lp_valid_p ? PORT_FILENAME (lp) : SCM_BOOL_F;
   char file[1024];
 
   /* guile counts lines from 0, we have to add one */

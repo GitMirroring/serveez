@@ -1,3 +1,10 @@
+2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[guile slog] For Guile 2.2, use ‘scm_port_filename’
+
+	* guile.c (PORT_FILENAME): New macro.
+	(guile_error): Use ‘PORT_FILENAME’.
+
 2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[lib] Follow ‘contentlength’ type change w/ format change.
