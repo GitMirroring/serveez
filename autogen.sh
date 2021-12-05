@@ -30,7 +30,7 @@ fi
 gbxtool=./guile-baux/guile-baux-tool
 
 # Short overview of the versions
-for tool in autoconf libtool automake makeinfo $gbxtool make ; do
+for tool in autoconf libtoolize automake makeinfo $gbxtool make ; do
     $tool --version | sed 's/^/using: /;1q'
 done
 
