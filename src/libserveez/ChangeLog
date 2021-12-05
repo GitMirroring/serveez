@@ -1,5 +1,14 @@
 2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[lib] Fix bug: Clear out the right amount of memory
+
+	Caught by GCC 10 -Wsizeof-pointer-memaccess.
+
+	* server-socket.c (svz_server_create):
+	Remove addressof operator (&) from 3rd arg to ‘memset’.
+
+2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[lib int] Pacify compiler warning re ‘strncpy’
 
 	This makes GCC 10 -Wstringop-truncation happy.

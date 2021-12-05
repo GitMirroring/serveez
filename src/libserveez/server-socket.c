@@ -514,7 +514,7 @@ svz_server_create (svz_portcfg_t *port)
                 svz_log_net_error ("close");
               return NULL;
             }
-          memset (&addr->sin_addr, 0, sizeof (&addr->sin_addr));
+          memset (&addr->sin_addr, 0, sizeof (addr->sin_addr));
         }
 #endif /* SO_BINDTODEVICE */
 
