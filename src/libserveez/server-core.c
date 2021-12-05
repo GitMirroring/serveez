@@ -1062,7 +1062,7 @@ svz_loop_one (void)
           if (str == NULL)
             snprintf (buf, sz, "Signal %d", signo);
           else
-            strncpy (buf, str, sz);
+            strncpy (buf, str, sz - 1);
         }
       else
         snprintf (buf, sz, "No such signal %d", signo);

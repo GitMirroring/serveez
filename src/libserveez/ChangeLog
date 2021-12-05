@@ -1,3 +1,12 @@
+2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[lib int] Pacify compiler warning re ‘strncpy’
+
+	This makes GCC 10 -Wstringop-truncation happy.
+
+	* server-core.c (svz_loop_one):
+	Reduce ‘n’ (3rd) arg to ‘strncpy’ by one.
+
 2015-03-08  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[build] Replace ‘AM_MAINTAINER_MODE’ w/ ‘SNUGGLE_MAINT_MODE’.
