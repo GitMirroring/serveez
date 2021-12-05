@@ -25,7 +25,7 @@
 #define FAIL() do { err = -1; goto out; } while(0)
 
 /* Global error flag.  */
-int guile_global_error;
+extern int guile_global_error;
 
 /* Export these functions.  */
 int guile_to_integer (SCM, int *);

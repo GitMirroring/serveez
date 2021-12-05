@@ -1,5 +1,11 @@
 2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[guile int] Fix bug: Use ‘extern’ to declare ‘guile_global_error’
+
+	* guile.h (guile_global_error): ...here.
+
+2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[guile slog] For Guile 2.2, use scm_port_{line,column}
 
 	* guile.c (PORT_LINUM, PORT_COL): New macros.
