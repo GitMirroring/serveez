@@ -28,7 +28,7 @@
 (write-config!
  '((define-server! 'prog-server '((binary  . "./btdt")
                                   (argv    . ("spew" "spew" "0"))
-                                  (do-fork . #t)))
+                                  (do-fork . #f)))
    (define-port! 'prog-tcp-port '((proto  . tcp)
                                   (port   . 1026)
                                   (ipaddr . *)))

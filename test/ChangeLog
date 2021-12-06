@@ -1,5 +1,15 @@
 2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[v] Fix bug: Specify ‘do-fork #f’
+
+	The ‘#t’ was causing a process leak
+	that required "killall serveez" to remedy.
+	It also bound to port 1026, which FUBARed t002.
+
+	* t001 (prog-server): ...here.
+
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[v] For Guile 2.2, import ‘(rnrs io ports) get-u8’
 
 	* common [guile-2.2]: ...here.
