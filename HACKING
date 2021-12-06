@@ -13,6 +13,7 @@ See the end for copying conditions.
 ***** Start using gnulib.
 
 * other stuff to do
+*** ‘unsigned long’ audit / conversion to stdint.h (notably ‘uint32_t’)
 *** [[elisp:(grep%20"git%20grep%20-n%20-H%20-E%20-e%20'(FIXME|TODO)'%20|%20grep%20-v%20-E%20'(^HACKING|ChangeLog)'")][grep FIXME|TODO]]
 *** admin
 ***** Offload [[file:BUGS][BUGS]] to savannah (can we preserve history?).
