@@ -1,5 +1,11 @@
 2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[dist] No longer distribute .xz tarball
+
+	* configure.ac (AM_INIT_AUTOMAKE): Remove option ‘dist-xz’.
+
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[boot] Update submodule guile-baux to 1368008082aac0fb36325783023e42d7fabe2848
 
 	* guile-baux: Do "git pull" there.
