@@ -176,7 +176,7 @@ guile_get_current_load_port (void)
   return SCM_UNDEFINED;
 }
 
-#if GI_LEVEL (2, 2)                     /* TODO: Use GI_LEVEL_2_2 */
+#if GI_LEVEL_2_2                        /* TODO: Do it the gi.[hc] way.  */
 #define PORT_FILENAME(x)  scm_port_filename (x)
 #define PORT_LINUM(x)     gi_scm2int (scm_port_line (x))
 #define PORT_COL(x)       gi_scm2int (scm_port_column (x))
