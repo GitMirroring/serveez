@@ -1,3 +1,13 @@
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[v] Accomodate Guile 2.2 ‘sendto’ restriction
+
+	Guile 2.2 ‘sendto’ expects a bytevector for its second arg.
+
+	* common [guile-2.2]: Use-module ‘(ice-9 iconv)’.\
+	(oneshot-loopback-datagram): Use ‘cond-expand’;
+	for ‘guile-2.2’, arrange to convert ‘msg’ to a bytevector.
+
 2020-01-07  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[v] Add abstraction: read-c

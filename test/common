@@ -27,6 +27,9 @@
 ;;; procedures
 
 (cond-expand
+ (guile-2.2
+  (use-modules
+   (ice-9 iconv)))
  (guile-2
   (use-modules
    (rnrs io ports)))
@@ -162,7 +165,9 @@
   (let* ((sent (sendto
                 ;; oneshot
                 (socket PF_INET SOCK_DGRAM 0)
-                msg
+                (cond-expand
+                 (guile-2.2 (string->bytevector msg "utf-8"))
+                 (else msg))
                 ;; loopback
                 AF_INET (logior (ash 127 24) 1)
                 port))
