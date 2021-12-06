@@ -29,7 +29,6 @@ Makefile.in
 /stamp-h*
 /serveez-*.tar.*
 
-/guile-baux
 /build-aux/ar-lib
 /build-aux/compile
 /build-aux/config.guess

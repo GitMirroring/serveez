@@ -1,5 +1,15 @@
 2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[boot] Use a Git submodule for guile-baux instead of cloning
+
+	The submodule was created with command:
+	$ git submodule add --force -b master -- https://git.savannah.gnu.org/git/guile-baux.git guile-baux
+
+	* .gitmodules: New.
+	* autogen.sh: Use ‘git submodule update --init’.
+
+2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[boot] Use "libtoolize" in autogen.sh, not "libtool"
 
 	* autogen.sh [tool version display]: ...here.

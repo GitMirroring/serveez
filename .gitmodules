@@ -1,0 +1,4 @@
+[submodule "guile-baux"]
+	path = guile-baux
+	url = https://www.gnuvola.org/software/guile-baux.git
+	branch = master

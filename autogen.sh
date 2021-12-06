@@ -21,11 +21,9 @@
 
 cd `dirname $0`
 
-# Lazily clone guile-baux-tool
-if [ ! -e guile-baux ]; then
-    git clone https://www.gnuvola.org/software/guile-baux.git guile-baux
-    (cd guile-baux && make)
-fi
+# Update guile-baux
+git submodule update --init
+(cd guile-baux && make)
 
 gbxtool=./guile-baux/guile-baux-tool
 
