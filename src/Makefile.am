@@ -190,7 +190,7 @@ if MAINT_MODE
 noinst_DATA = scm.tsar c.tsar
 endif
 
-foo_ar_opts = -v -l scheme -c utf-8 -m '(guile)'
+foo_ar_opts = -v -F -l scheme -c utf-8 -m '(guile)'
 foo_ar_update = $(foo_ar_opts) -f $@ update $^
 
 scm_docable = guile-boot.scm

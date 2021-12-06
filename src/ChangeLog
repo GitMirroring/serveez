@@ -1,3 +1,9 @@
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	[build int] Specify ‘--forward-scan’ to ‘$(gx) c-tsar’
+
+	* Makefile.am (foo_ar_opts): Add ‘-F’.
+
 2021-12-05  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	[guile int] Fix bug: Use ‘extern’ to declare ‘guile_global_error’
