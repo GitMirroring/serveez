@@ -1,5 +1,11 @@
 2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[v] For Guile 2.2, import ‘(rnrs io ports) get-u8’
+
+	* common [guile-2.2]: ...here.
+
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[v] Accomodate Guile 2.2 ‘sendto’ restriction
 
 	Guile 2.2 ‘sendto’ expects a bytevector for its second arg.
