@@ -1,5 +1,9 @@
 2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	Release: 0.3.0
+
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[v] Fix bug: Specify ‘do-fork #f’
 
 	The ‘#t’ was causing a process leak

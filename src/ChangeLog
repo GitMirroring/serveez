@@ -1,5 +1,9 @@
 2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	Release: 0.3.0
+
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[lib int] Use ‘GI_LEVEL_2_2’ more
 
 	* guile.c (PORT_FILENAME, PORT_LINUM, PORT_COL): ...here.

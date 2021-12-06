@@ -2,6 +2,55 @@ NEWS for GNU Serveez
 See end for copying conditions.
 
 
+- 0.3.0 | 2021-12-06
+
+  - distribution no longer in .xz format
+
+    The .lz tarball works fine, 'nuff said.
+
+  - many portability tweaks
+
+    GNU Serveez now compiles and passes "make check" on a 64-bit
+    system with Guile 2.2.7 installed.  There are also changes for
+    Guile 2.0 in the mix.
+
+    NB: Guile 2.x "auto-compilation" is suppressed during configure
+    and build phases.  To manually disable it for testing, use:
+    "make check GUILE_AUTO_COMPILE=0".
+
+    Contributions for OSX and other BSDs have been installed (but
+    not tested by the maintainers).
+    THANKS to Julian Graham.
+
+  - miscellaneous bugfixes
+
+    Some of these relate to 32- vs 64-bit assumptions.  Others are
+    to appease the ever more stringent demands of modern C compilers
+    (i.e., GCC).  Some are related to the portability tweaks, above.
+
+    One in particular addresses CVE-2019-16200.
+    THANKS to Austin James Gadient.
+
+  - shell used for "make check" can be specified
+
+    You can do "make check CHECKSHELL=/my/spiffy/sh", for example.
+    THANKS to Eric Bavier.
+
+  - bootstrap/maintenance tools
+
+    upgraded:
+
+     Guile-BAUX 20211106.0154.1368008
+     GNU Texinfo 6.8
+     GNU Automake 1.16.5
+     GNU gnulib 2021-12-06 00:16:10
+     GNU Autoconf 2.71
+
+    as before:
+
+     GNU Libtool 2.4.6
+
+
 - 0.2.2 | 2013-12-02
 
   - bugfixes

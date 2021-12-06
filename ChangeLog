@@ -1,5 +1,11 @@
 2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	Release: 0.3.0
+
+	* configure.ac (AC_INIT): Bump version to "0.3.0" for release.
+
+2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	[dist] No longer distribute .xz tarball
 
 	* configure.ac (AM_INIT_AUTOMAKE): Remove option ‘dist-xz’.
