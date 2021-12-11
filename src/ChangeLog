@@ -1,5 +1,17 @@
 2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	[build] Fix bug: Specify -F only to c-tsar
+
+	In 2021-12-06, "Specify ‘--forward-scan’ to ‘$(gx) c-tsar’",
+	the option ‘-F’ was added to a makefile variable common to
+	both tsar and c-tsar.  That was a mistake because only c-tsar
+	accepts ‘-F’ and not tsar.
+
+	* Makefile.am (foo_ar_opts): Delete ‘-F’.
+	(c.tsar): Specify ‘-F’ in c-tsar command-line.
+
+2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	Use https for GNU URLs
 
 	* option.c (version, GNU): ...here.
