@@ -105,14 +105,14 @@ You can skip this section if you are familiar with the GNU'ish way of
 configuring, compiling and installing a GNU package.
 
 @subsubsection Getting the source
-Serveez can be found on @uref{http://ftp.gnu.org/gnu/serveez/}, on one
-of the mirrors (@uref{http://www.gnu.org/prep/ftp.html}) or at its
+Serveez can be found on @uref{https://ftp.gnu.org/gnu/serveez/}, on one
+of the mirrors (@uref{https://www.gnu.org/prep/ftp.html}) or at its
 original location @uref{http://www.lkcc.org/~ela/download/}.
 
 @subsubsection Requirements
 Serveez needs GNU Guile (Ubiquitous Intelligent Language for Extensions).
 The current version of Serveez is known to work with Guile 1.3 and later.
-Guile can be downloaded at @uref{http://ftp.gnu.org/gnu/guile/}.
+Guile can be downloaded at @uref{https://ftp.gnu.org/gnu/guile/}.
 
 When installing Guile, consider specifying to its @file{configure}
 script options along the lines of:
@@ -402,7 +402,7 @@ file no matter whether you passed a @samp{-f} command line switch or not.
 
 To make configuring more fun we did not invent yet another configuration
 file format.  Instead we use a dialect of the Scheme programming language
-called GNU Guile (@uref{http://www.gnu.org/software/guile/}).  There is no
+called GNU Guile (@uref{https://www.gnu.org/software/guile/}).  There is no
 need to be worried if you are not a programmer.  What you have to do is
 really simple and this document shows you everything you need to know.  We
 also provide many examples.  However there are some simple concepts you

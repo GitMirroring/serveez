@@ -27,7 +27,7 @@ and \*(pb programs are properly installed at your site, the command
 should give you access to the complete manual.
 Additionally, the \*(SZ homepage:
 .IP
-.B http://www.gnu.org/software/serveez/
+.B https://www.gnu.org/software/serveez/
 .PP
 has news and links to the latest release, development site, etc.
 .\"

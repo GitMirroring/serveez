@@ -1,3 +1,9 @@
+2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
+
+	Use https for GNU URLs
+
+	* option.c (version, GNU): ...here.
+
 2021-12-06  Thien-Thi Nguyen  <ttn@gnu.org>
 
 	Release: 0.3.0
