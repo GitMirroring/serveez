@@ -6,7 +6,7 @@ See the end for copying conditions.
 
 * next
 *** features
-***** Check for [[http://www.gnuvola.org/software/xdgdirs/][xdgdirs]]; use if no ‘-c FILENAME’.
+***** Check for [[https://www.gnuvola.org/software/xdgdirs/][xdgdirs]]; use if no ‘-c FILENAME’.
 *** internal
 ***** Move options processing to Scheme.
 ***** Move serveez ‘main’ to Scheme.
@@ -92,7 +92,7 @@ See the end for copying conditions.
 ******* (if modern libtool ok) don't patch configure
 ***** modernize [[file:configure.ac][configure.ac]] and [[file:m4/inc.m4][m4/inc.m4]]
 ******* remove homegrown warnings/optimizations machinery
-******* drop SVZ_SOLARIS_LIBTOOL ([[http://lists.gnu.org/archive/html/libtool/2011-02/msg00009.html][cruft]])
+******* drop SVZ_SOLARIS_LIBTOOL ([[https://lists.gnu.org/archive/html/libtool/2011-02/msg00009.html][cruft]])
 ******* drop redundant AC_DEFINE forms
 ******* drop redundant AC_SUBST forms
 ******* use AC_PREREQ
@@ -381,7 +381,7 @@ See the end for copying conditions.
 
 * etc
 #+STARTUP: odd
-#+LINK: dbts   http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=
+#+LINK: dbts   https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=
 #+LINK: svsup  https://savannah.gnu.org/support/?
 
 

@@ -26,7 +26,7 @@ From:        Eric Bavier
 State:       fixed (2013-10-21/ttn)
 Date:        2013-10-19
 Description: "make check" fails for VPATH build.  See also:
-             <http://lists.gnu.org/archive/html/bug-serveez/2013-10/msg00000.html>.
+             <https://lists.gnu.org/archive/html/bug-serveez/2013-10/msg00000.html>.
 Fix:         Jam ‘GUILE_LOAD_PATH’ in ‘TESTS_ENVIRONMENT’ and
              use ‘primitive-load-path’ everywhere.
 

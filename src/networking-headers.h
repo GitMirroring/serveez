@@ -13,7 +13,7 @@
  * General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with this package.  If not, see <http://www.gnu.org/licenses/>.
+ * along with this package.  If not, see <https://www.gnu.org/licenses/>.
  */
 
 #ifndef __NETWORKING_HEADERS_H__
@@ -28,7 +28,7 @@
 # include <arpa/inet.h>
 # include <netinet/in.h>
 /* See:
- * http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap02.html
+ * https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap02.html
  */
 # define IPV6_OK  (0 < _POSIX_IPV6)
 #endif

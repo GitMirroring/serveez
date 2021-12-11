@@ -14,7 +14,7 @@
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with this package.  If not, see <http://www.gnu.org/licenses/>.
+ * along with this package.  If not, see <https://www.gnu.org/licenses/>.
  */
 
 #include "config.h"
@@ -27,7 +27,7 @@
 #include "libserveez/address.h"
 
 /* Why is ‘struct svz_address’ internal?
-   <http://lists.gnu.org/archive/html/dev-serveez/2011-05/msg00003.html>
+   <https://lists.gnu.org/archive/html/dev-serveez/2011-05/msg00003.html>
 
    It is internal to maximize implementation slack as well as API/ABI
    stability.  This is important because the type is meant to be flexible

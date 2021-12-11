@@ -13,7 +13,7 @@
 ;; GNU General Public License for more details.
 ;;
 ;; You should have received a copy of the GNU General Public License
-;; along with this package.  If not, see <http://www.gnu.org/licenses/>.
+;; along with this package.  If not, see <https://www.gnu.org/licenses/>.
 
 ;;; Code:
 
@@ -30,7 +30,7 @@
 
 (write-config!
  ;; NB: Based on code posted by Mike Gran:
- ;; <http://lists.gnu.org/archive/html/bug-serveez/2013-03/msg00004.html>
+ ;; <https://lists.gnu.org/archive/html/bug-serveez/2013-03/msg00004.html>
  '((define COUNT (make-object-property))
 
    (define (fse s . args)
