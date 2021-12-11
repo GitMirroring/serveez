@@ -1,5 +1,9 @@
 2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
 
+	Release: 0.3.1
+
+2021-12-11  Thien-Thi Nguyen  <ttn@gnu.org>
+
 	Use https for GNU URLs
 
 	* serveez.texi (Build and install, The config file): ...here.
